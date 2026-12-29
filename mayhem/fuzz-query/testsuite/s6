@@ -1,0 +1,1 @@
+count series where name like "x*"

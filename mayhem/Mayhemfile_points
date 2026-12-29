@@ -1,0 +1,9 @@
+project: savantenvs/siridb-server
+target: fuzz-points
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-points/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_points
+    libfuzzer: true
+    timeout: 5

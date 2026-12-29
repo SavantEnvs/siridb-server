@@ -1,0 +1,1 @@
+list shards where size > 100 and (sid < 5 or sid > 7)

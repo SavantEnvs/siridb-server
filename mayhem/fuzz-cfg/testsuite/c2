@@ -1,0 +1,6 @@
+[siridb]
+listen_client_port = 9000
+[x]
+name=value
+; comment
+# c

@@ -1,0 +1,1 @@
+list series name, length where length > 10 and name ~ "a.*"

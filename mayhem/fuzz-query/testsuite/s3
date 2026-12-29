@@ -1,0 +1,1 @@
+select mean(1h) from "series-001", "series-002" between 1360152000 and 1360152000 + 1d merge as "series" using mean(1)

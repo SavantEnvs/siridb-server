@@ -1,0 +1,1 @@
+list servers name, status where (status == running or version != "2.0") and uptime > 5
